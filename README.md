@@ -3,7 +3,7 @@
 [简体中文](README.zh-CN.md)
 
 [![CI](https://github.com/KanadeK/zupulint/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/zupulint/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ZupuLint is a privacy-first, local genealogy data linter. It really parses GEDCOM, CSV, Excel (`.xlsx`), and JSON into one canonical model, then runs 26 deterministic checks for structure, chronology, generations and Chinese generation characters, succession, possible duplicate people, privacy, and data quality.
 
@@ -200,4 +200,4 @@ See [ROADMAP.md](ROADMAP.md) for planned GEDCOM 7 coverage, non-mutating repair 
 - Contributing: [CONTRIBUTING.md](CONTRIBUTING.md)
 - Security policy: [SECURITY.md](SECURITY.md)
 - Citation metadata: [CITATION.cff](CITATION.cff)
-- License: [Apache-2.0](LICENSE)
+- License: [MITNC-1.0](LICENSE)

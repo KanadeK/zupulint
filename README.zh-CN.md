@@ -3,7 +3,7 @@
 [English](README.md)
 
 [![CI](https://github.com/KanadeK/zupulint/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/zupulint/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 谱校是一款隐私优先、默认本地运行的族谱数据校核工具。它会真实解析 GEDCOM、CSV、Excel（`.xlsx`）和 JSON，转换为统一模型，再执行 26 条确定性规则，覆盖结构、年代、世代与字辈、收养继嗣、疑似重复人物、隐私和数据质量。
 
@@ -198,4 +198,4 @@ git status --short
 - 贡献指南：[CONTRIBUTING.md](CONTRIBUTING.md)
 - 安全策略：[SECURITY.md](SECURITY.md)
 - 引用信息：[CITATION.cff](CITATION.cff)
-- 协议：[Apache-2.0](LICENSE)
+- 协议：[MITNC-1.0](LICENSE)
